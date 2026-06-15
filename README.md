@@ -1,39 +1,31 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f0f0f,50:4c1d95,100:7c3aed&text=Habiba%20Walid&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0d1117,50:6d28d9,100:a855f7&text=Habiba%20Walid&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38"/>
 
 # 👩🏻‍💻 Habiba Walid
 
 ### IT Student • Front-End Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Angular+Developer;Currently+Learning+.NET;Building+Projects+Every+Day"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Angular+Developer;Learning+.NET;Building+Projects"/>
 
 </div>
 
-<br>
+---
 
 ## 💜 About Me
 
 ```csharp
 public class Habiba
 {
-    public string University = "Borg El Arab Technological University";
-
     public string Role = "Front-End Developer";
 
-    public string CurrentLearning = ".NET";
+    public string Education = "IT Student";
 
-    public string[] Skills =
-    {
-        "Angular",
-        "JavaScript",
-        "Python",
-        "Java"
-    };
+    public string CurrentLearning = ".NET";
 }
 ```
 
-<br>
+---
 
 ## 🛠️ Tech Stack
 
@@ -43,15 +35,15 @@ public class Habiba
 
 </div>
 
-<br>
+---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&theme=midnight-purple&show_icons=true&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
@@ -63,21 +55,15 @@ public class Habiba
 
 </div>
 
-<br>
+---
 
-## 🌐 Connect With Me
+## 🔗 Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/habiba-walid-0ab2b2348">
 
-<img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/>
-
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-
-<img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white"/>
 
 </a>
 
@@ -87,6 +73,6 @@ public class Habiba
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0f0f0f,50:4c1d95,100:7c3aed"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:0d1117,50:6d28d9,100:a855f7"/>
 
 </div>
