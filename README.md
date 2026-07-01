@@ -31,7 +31,7 @@ public class Habiba
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,typescript,angular,c++,python,java,cs,dotnet,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,typescript,angular,python,java,cs,dotnet,git,github,vscode"/>
 
 </div>
 
