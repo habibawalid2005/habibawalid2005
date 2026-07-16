@@ -6,48 +6,54 @@
 
 ### IT Student • Front-End Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Angular+Developer;Learning+.NET;Building+Projects"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=Front-End+Developer;Angular+Developer;Learning+.NET;Building+Awesome+Projects" />
 
 </div>
 
 ---
 
-## 💜 About Me
+# 💜 About Me
 
 ```csharp
 public class Habiba
 {
-    public string Role = "Front-End Developer";
-
-    public string Education = "IT Student";
-
-    public string CurrentLearning = ".NET";
+    public string Name => "Habiba Walid";
+    public string Role => "Front-End Developer";
+    public string Education => "IT Student";
+    public string Learning => ".NET";
+    public string[] Skills =>
+    {
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+    };
 }
 ```
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,typescript,angular,python,java,cs,dotnet,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,typescript,angular,python,java,cs,dotnet,git,github,vscode" />
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+# 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-</div> 
-
-<br>
+</div>
 
 <div align="center">
 
@@ -57,19 +63,21 @@ public class Habiba
 
 ---
 
-## 🔗 Connect
+# 🔗 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/habiba-walid-0ab2b2348">
+<img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white"/>
-
+<a href="https://github.com/habibawalid2005">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
