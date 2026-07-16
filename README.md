@@ -49,10 +49,9 @@ public class Habiba
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=1800"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true"/>
-
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=1800"/>
 </div>
 
 <div align="center">
