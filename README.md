@@ -39,13 +39,13 @@ public class Habiba
 
 ## 📊 GitHub Analytics
 
-<!-- <div align="center">
+<div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=habibawalid2005&show_icons=true&theme=midnight-purple&hide_border=true"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibawalid2005&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-</div> -->
+</div> 
 
 <br>
 
